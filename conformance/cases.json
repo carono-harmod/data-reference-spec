@@ -1,0 +1,22 @@
+{
+  "specification": "harmod.data-reference@0.1.0",
+  "status": "candidate",
+  "cases": [
+    {
+      "id": "REFERENCE-001",
+      "requirements": [
+        "DATA-REF-001",
+        "DATA-REF-002"
+      ],
+      "contract": "harmod.data.reference",
+      "operation": "receive",
+      "input": {
+        "reference": "opaque:item-123"
+      },
+      "expected": {
+        "reference": "opaque:item-123"
+      },
+      "expectedExternalAccess": 0
+    }
+  ]
+}
